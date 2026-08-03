@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="text" id="text" placeholder="enter your name">
+  <button id="btn">Change</button>
+  <br>
+  <p>hello <span>Guest</span></p>
+
+  <script>
+    let text = document.getElementById("text");
+    let btn = document.getElementById("btn");
+
+    btn.addEventListener("click", () => {
+      let getText = document.getElementsByTagName("span");
+      console.log(text.value);
+      console.log(getText);
+      
+      getText[0].textContent = text.value;
+      
+    })
+  </script>
+</body>
+</html>

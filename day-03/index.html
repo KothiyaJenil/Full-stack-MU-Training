@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <button id="changeTheme">Toggle theme</button>
+  <button id="reset">reset</button>
+  <h1 id="txt">change text color</h1>
+
+
+  <script>
+    let btn = document.getElementById("changeTheme");
+    let txt = document.getElementById("txt");
+    let reset = document.getElementById("reset");
+
+    let isToggle = false;
+
+    btn.addEventListener("click", () => {
+
+      if (!isToggle) {
+        isToggle = true;
+        document.body.style.background = "black";
+        txt.innerText = "color black"
+        txt.style.color = "white";
+      }
+      else {
+        isToggle = false;
+        document.body.style.background = "white";
+        txt.innerText = "color white"
+        txt.style.color = "black";
+      }
+    })
+
+    reset.addEventListener('click', () => window.location.reload())
+
+  </script>
+</body>
+
+</html>
