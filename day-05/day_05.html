@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body style="background-color: black;">
+  <h1 style="font-size: 20rem; text-align: center; color: white;">
+    00:00:00
+  </h1>
+
+  <script>
+    let h1 = document.querySelector('h1');
+
+    setInterval(() => {
+      h1.innerText = new Date().toLocaleTimeString();
+    }, 1000);
+  </script>
+</body>
+</html>
